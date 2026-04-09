@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cambridge B2 First - Practice Test 4</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.23/jspdf.plugin.autotable.min.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; background-color: #f8fafc; }
+        .sticky-timer { position: sticky; top: 0; z-index: 50; }
+        .part-container { display: none; }
+        .part-container.active { display: block; }
+        .input-underline { border-bottom: 2px solid #cbd5e1; outline: none; transition: border-color 0.2s; background: transparent; }
+        .input-underline:focus { border-color: #3b82f6; }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+
+    <div class="max-w-4xl mx-auto">
+        <!-- Header & Timer -->
+        <header class="bg-white rounded-xl shadow-sm p-6 mb-8 sticky-timer flex flex-col md:flex-row justify-between items-center gap-4">
+            <div>
+                <h1 class="text-2xl font-bold text-slate-800">Cambridge B2 First: Test 4</h1>
+                <p class="text-slate-500">Reading and Use of English</p>
+            </div>
+            <div class="flex items-center gap-6">
+                <div id="timer" class="text-3xl font-mono font-bold text-blue-600 bg-blue-50 px-4 py-2 rounded-lg">
+                    75:00
+                </div>
+                <button onclick="submitTest()" class="bg-green-600 hover:bg-green-700 text-white font-bold py-2 px-6 rounded-lg transition">
+                    Submit Test
+                </button>
+            </div>
+        </header>
+
+        <!-- Navigation -->
+        <nav class="flex flex-wrap gap-2 mb-6">
+            <button onclick="showPart(1)" id="btn-part-1" class="nav-btn bg-blue-600 text-white px-4 py-2 rounded-md">Part 1</button>
+            <button onclick="showPart(2)" id="btn-part-2" class="nav-btn bg-white text-slate-600 px-4 py-2 rounded-md border">Part 2</button>
+            <button onclick="showPart(3)" id="btn-part-3" class="nav-btn bg-white text-slate-600 px-4 py-2 rounded-md border">Part 3</button>
+            <button onclick="showPart(4)" id="btn-part-4" class="nav-btn bg-white text-slate-600 px-4 py-2 rounded-md border">Part 4</button>
+            <button onclick="showPart(5)" id="btn-part-5" class="nav-btn bg-white text-slate-600 px-4 py-2 rounded-md border">Part 5</button>
+            <button onclick="showPart(6)" id="btn-part-6" class="nav-btn bg-white text-slate-600 px-4 py-2 rounded-md border">Part 6</button>
+            <button onclick="showPart(7)" id="btn-part-7" class="nav-btn bg-white text-slate-600 px-4 py-2 rounded-md border">Part 7</button>
+        </nav>
+
+        <form id="testForm">
+            <!-- PART 1 -->
+            <section id="part-1" class="part-container active bg-white p-8 rounded-xl shadow-sm">
+                <h2 class="text-xl font-bold mb-4">Part 1: Multiple-choice Cloze</h2>
+                <p class="mb-4 text-slate-600">For questions 1-8, read the text below and decide which word (A, B, C or D) best fits each gap.</p>
+                <div class="bg-blue-50 p-4 rounded-lg mb-6 italic">
+                    <strong>Example:</strong> 0. A informed B told C shown D said. <strong>Answer: C</strong>
+                </div>
+                <h3 class="text-lg font-semibold text-center mb-4 underline uppercase">School lunch</h3>
+                <p class="leading-relaxed text-lg mb-8">
+                    Research has (0) <span class="font-bold">shown</span> that over half the children in Britain who take their own lunches to school do not eat properly in the middle of the day. In Britain schools have to provide meals at lunchtime. Children can (1) 
+                    <select name="q1" class="border-b-2 border-slate-300 focus:border-blue-500 outline-none px-1">
+                        <option value="">-</option><option value="A">A. prefer</option><option value="B">B. manage</option><option value="C">C. want</option><option value="D">D. choose</option>
+                    </select>
+                    to bring their own food or have lunch in the school canteen.
+                    One surprising (2)
+                    <select name="q2" class="border-b-2 border-slate-300 focus:border-blue-500 outline-none px-1">
+                        <option value="">-</option><option value="A">A. finding</option><option value="B">B. number</option><option value="C">C. result</option><option value="D">D. figure</option>
+                    </select>
+                    of this research is that school meals are much healthier than lunches brought in from home. There are strict standards for the preparation of school meals, which have to include fruit, vegetables, meat and a dairy item. Lunchboxes (3)
+                    <select name="q3" class="border-b-2 border-slate-300 focus:border-blue-500 outline-none px-1">
+                        <option value="">-</option><option value="A">A. examined</option><option value="B">B. checked</option><option value="C">C. tested</option><option value="D">D. evaluated</option>
+                    </select>
+                    by researchers contained sweet drinks, crisps and chocolate bars, so the children (4)
+                    <select name="q4" class="border-b-2 border-slate-300 focus:border-blue-500 outline-none px-1">
+                        <option value="">-</option><option value="A">A. consumed</option><option value="B">B. ate</option><option value="C">C. swallowed</option><option value="D">D. took</option>
+                    </select>
+                    an unhealthy amount of sugar at lunchtime.
+                    The research will provide a better (5)
+                    <select name="q5" class="border-b-2 border-slate-300 focus:border-blue-500 outline-none px-1">
+                        <option value="">-</option><option value="A">A. understanding</option><option value="B">B. knowledge</option><option value="C">C. concept</option><option value="D">D. view</option>
+                    </select>
+                    of why the percentage of overweight students in Britain has (6)
+                    <select name="q6" class="border-b-2 border-slate-300 focus:border-blue-500 outline-none px-1">
+                        <option value="">-</option><option value="A">A. raised</option><option value="B">B. increased</option><option value="C">C. expanded</option><option value="D">D. climbed</option>
+                    </select>
+                    in the last decade. Children can easily develop bad eating (7)
+                    <select name="q7" class="border-b-2 border-slate-300 focus:border-blue-500 outline-none px-1">
+                        <option value="">-</option><option value="A">A. routines</option><option value="B">B. manners</option><option value="C">C. habits</option><option value="D">D. customs</option>
+                    </select>
+                    at this age, and it's important to try and do something to (8)
+                    <select name="q8" class="border-b-2 border-slate-300 focus:border-blue-500 outline-none px-1">
+                        <option value="">-</option><option value="A">A. prevent</option><option value="B">B. avoid</option><option value="C">C. stop</option><option value="D">D. ban</option>
+                    </select>
+                    it.
+                </p>
+            </section>
+
+            <!-- PART 2 -->
+            <section id="part-2" class="part-container bg-white p-8 rounded-xl shadow-sm">
+                <h2 class="text-xl font-bold mb-4">Part 2: Open Cloze</h2>
+                <p class="mb-4 text-slate-600">For questions 9-16, read the text below and think of the word which best fits each gap. Use only ONE word in each gap.</p>
+                <div class="bg-blue-50 p-4 rounded-lg mb-6 italic">
+                    <strong>Example:</strong> 0. THE
+                </div>
+                <h3 class="text-lg font-semibold text-center mb-4 underline uppercase">The world's oldest shoes</h3>
+                <p class="leading-relaxed text-lg mb-8">
+                    In 2010, archaeologists in Armenia discovered (0) <span class="font-bold">the</span> world's oldest leather shoe. (9) <input type="text" name="q9" class="input-underline w-24 text-center uppercase"> was found in a cave and is believed to be over 5,500 years old. The shoe was made (10) <input type="text" name="q10" class="input-underline w-24 text-center uppercase"> a single piece of cow leather and was filled (11) <input type="text" name="q11" class="input-underline w-24 text-center uppercase"> grass, perhaps to keep the foot warm or to maintain the shape of the shoe. (12) <input type="text" name="q12" class="input-underline w-32 text-center uppercase"> the shoe is very old, it is in excellent condition. This is (13) <input type="text" name="q13" class="input-underline w-24 text-center uppercase"> the cave was very dry and cool. The shoe is a size 37, (14) <input type="text" name="q14" class="input-underline w-24 text-center uppercase"> suggests it belonged to a woman, but it could also have been worn (15) <input type="text" name="q15" class="input-underline w-24 text-center uppercase"> a man with small feet. The discovery provides us with a fascinating insight (16) <input type="text" name="q16" class="input-underline w-24 text-center uppercase"> how people lived in the past.
+                </p>
+            </section>
+
+            <!-- PART 3 -->
+            <section id="part-3" class="part-container bg-white p-8 rounded-xl shadow-sm">
+                <h2 class="text-xl font-bold mb-4">Part 3: Word Formation</h2>
+                <p class="mb-4 text-slate-600">For questions 17-24, use the word given in capitals to form a word that fits in the gap.</p>
+                <div class="bg-blue-50 p-4 rounded-lg mb-6 italic">
+                    <strong>Example:</strong> 0. DREAM (DREAM)
+                </div>
+                <h3 class="text-lg font-semibold text-center mb-4 underline uppercase">A career in music</h3>
+                <div class="leading-relaxed text-lg mb-8 space-y-6">
+                    <p>
+                        For many young people, playing in a band is a (0) <span class="font-bold">dream</span>. However, turning this into a (17) 
+                        <input type="text" name="q17" class="input-underline w-32 text-center uppercase" placeholder="[REAL]"> 
+                        is not easy. It requires a lot of (18) 
+                        <input type="text" name="q18" class="input-underline w-32 text-center uppercase" placeholder="[DEDICATE]"> 
+                        and hard work. Firstly, you need to be a (19) 
+                        <input type="text" name="q19" class="input-underline w-32 text-center uppercase" placeholder="[TALENT]"> 
+                        musician. You also need to practice regularly.
+                    </p>
+                    <p>
+                        If you want to be (20) 
+                        <input type="text" name="q20" class="input-underline w-32 text-center uppercase" placeholder="[SUCCESS]">, 
+                        you have to perform live as much as possible. This builds your (21) 
+                        <input type="text" name="q21" class="input-underline w-32 text-center uppercase" placeholder="[CONFIDENT]">. 
+                        Sometimes, the music industry can be (22) 
+                        <input type="text" name="q22" class="input-underline w-48 text-center uppercase" placeholder="[PREDICT]">, 
+                        and many bands experience (23) 
+                        <input type="text" name="q23" class="input-underline w-48 text-center uppercase" placeholder="[DISAPPOINT]">. 
+                        But with the right (24) 
+                        <input type="text" name="q24" class="input-underline w-48 text-center uppercase" placeholder="[COMBINE]"> 
+                        of skill and luck, you might make it.
+                    </p>
+                </div>
+            </section>
+
+            <!-- PART 4 -->
+            <section id="part-4" class="part-container bg-white p-8 rounded-xl shadow-sm">
+                <h2 class="text-xl font-bold mb-4">Part 4: Key Word Transformation</h2>
+                <p class="mb-4 text-slate-600">For questions 25-30, complete the second sentence so that it has a similar meaning to the first, using the word given. Do not change the word given. Use between 2 and 5 words.</p>
+                <div class="space-y-8">
+                    <div>
+                        <p class="font-semibold mb-2">25. I haven't seen my brother for two weeks.</p>
+                        <p class="mb-2 italic text-slate-500 font-bold uppercase">TIME</p>
+                        <p>The last <input type="text" name="q25" class="input-underline w-64 text-center uppercase"> my brother was two weeks ago.</p>
+                    </div>
+                    <div>
+                        <p class="font-semibold mb-2">26. The weather was so bad that we stayed indoors.</p>
+                        <p class="mb-2 italic text-slate-500 font-bold uppercase">SUCH</p>
+                        <p>It was <input type="text" name="q26" class="input-underline w-64 text-center uppercase"> we stayed indoors.</p>
+                    </div>
+                    <div>
+                        <p class="font-semibold mb-2">27. 'Did you buy the tickets?' she asked me.</p>
+                        <p class="mb-2 italic text-slate-500 font-bold uppercase">BOUGHT</p>
+                        <p>She asked me <input type="text" name="q27" class="input-underline w-64 text-center uppercase"> the tickets.</p>
+                    </div>
+                    <div>
+                        <p class="font-semibold mb-2">28. I don't want to go to the party tonight.</p>
+                        <p class="mb-2 italic text-slate-500 font-bold uppercase">RATHER</p>
+                        <p>I <input type="text" name="q28" class="input-underline w-64 text-center uppercase"> to the party tonight.</p>
+                    </div>
+                    <div>
+                        <p class="font-semibold mb-2">29. They are going to build a new bridge here.</p>
+                        <p class="mb-2 italic text-slate-500 font-bold uppercase">BUILT</p>
+                        <p>A new bridge is <input type="text" name="q29" class="input-underline w-64 text-center uppercase"> here.</p>
+                    </div>
+                    <div>
+                        <p class="font-semibold mb-2">30. You should start doing your homework now.</p>
+                        <p class="mb-2 italic text-slate-500 font-bold uppercase">TIME</p>
+                        <p>It is <input type="text" name="q30" class="input-underline w-64 text-center uppercase"> doing your homework.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- PART 5 -->
+            <section id="part-5" class="part-container bg-white p-8 rounded-xl shadow-sm">
+                <h2 class="text-xl font-bold mb-4">Part 5: Multiple Choice (Reading)</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div id="text-p5" class="bg-slate-50 p-4 rounded-lg text-sm max-h-[600px] overflow-y-auto leading-relaxed">
+                        <h3 class="font-bold text-center mb-4 uppercase">My First Mountain Climb</h3>
+                        <p class="mb-2">It was early morning when we set off. The air was crisp, and the mountain loomed ahead, its peak hidden in the clouds. I had been training for this climb for six months, but as I looked up, a sudden wave of excitement washed over me. My guide, a seasoned climber named David, assured me that the conditions were perfect for a beginner.</p>
+                        <p class="mb-2">The first few hours were relatively easy. The path wound gently through a dense pine forest, and the scent of the trees was incredibly refreshing. However, as we climbed above the tree line, the terrain changed dramatically. The path became steep and rocky, and I soon found that the heavy backpack I was carrying was my biggest challenge. Every step required effort, and my muscles began to ache.</p>
+                        <p class="mb-2">Around midday, we stopped for a break. Looking down, the view was spectacular. The valley we had left behind looked like a patchwork quilt of green and yellow fields. David pointed out a small lake in the distance, sparkling in the sunlight. 'That's where we started,' he said with a smile. Seeing how far we had come gave me the motivation I needed to continue.</p>
+                        <p class="mb-2">The final stretch to the summit was the most difficult part of the day. The air was noticeably thinner, making it harder to breathe, and the temperature had dropped significantly. We had to scramble over large boulders, using our hands as much as our feet. When we finally reached the top, the feeling of accomplishment was overwhelming. We stood there in silence, taking in the panoramic view of the surrounding peaks.</p>
+                        <p class="mb-2">The descent was physically easier but required a lot of concentration to avoid slipping on the loose rocks. By the time we reached the base camp, I was exhausted but incredibly proud. I knew this wouldn't be my last mountain.</p>
+                    </div>
+                    <div class="space-y-6">
+                        <div>
+                            <p class="font-semibold mb-2">31. How did the writer feel at the beginning of the climb?</p>
+                            <div class="space-y-1">
+                                <label class="block"><input type="radio" name="q31" value="A"> A. excited</label>
+                                <label class="block"><input type="radio" name="q31" value="B"> B. scared</label>
+                                <label class="block"><input type="radio" name="q31" value="C"> C. bored</label>
+                                <label class="block"><input type="radio" name="q31" value="D"> D. tired</label>
+                            </div>
+                        </div>
+                        <div>
+                            <p class="font-semibold mb-2">32. What was the biggest challenge for the writer in the second paragraph?</p>
+                            <div class="space-y-1">
+                                <label class="block"><input type="radio" name="q32" value="A"> A. the weather</label>
+                                <label class="block"><input type="radio" name="q32" value="B"> B. the heavy backpack</label>
+                                <label class="block"><input type="radio" name="q32" value="C"> C. the steep path</label>
+                                <label class="block"><input type="radio" name="q32" value="D"> D. the altitude</label>
+                            </div>
+                        </div>
+                        <div>
+                            <p class="font-semibold mb-2">33. What gave the writer motivation during the midday break?</p>
+                            <div class="space-y-1">
+                                <label class="block"><input type="radio" name="q33" value="A"> A. resting their muscles</label>
+                                <label class="block"><input type="radio" name="q33" value="B"> B. talking to David</label>
+                                <label class="block"><input type="radio" name="q33" value="C"> C. seeing how far they had climbed</label>
+                                <label class="block"><input type="radio" name="q33" value="D"> D. eating their lunch</label>
+                            </div>
+                        </div>
+                        <div>
+                            <p class="font-semibold mb-2">34. Why was the final stretch the most difficult?</p>
+                            <div class="space-y-1">
+                                <label class="block"><input type="radio" name="q34" value="A"> A. The path disappeared.</label>
+                                <label class="block"><input type="radio" name="q34" value="B"> B. It started raining.</label>
+                                <label class="block"><input type="radio" name="q34" value="C"> C. They were running out of water.</label>
+                                <label class="block"><input type="radio" name="q34" value="D"> D. It was harder to breathe due to thin air.</label>
+                            </div>
+                        </div>
+                        <div>
+                            <p class="font-semibold mb-2">35. How did the writer feel upon reaching the summit?</p>
+                            <div class="space-y-1">
+                                <label class="block"><input type="radio" name="q35" value="A"> A. overwhelmed with accomplishment</label>
+                                <label class="block"><input type="radio" name="q35" value="B"> B. disappointed by the view</label>
+                                <label class="block"><input type="radio" name="q35" value="C"> C. too tired to enjoy it</label>
+                                <label class="block"><input type="radio" name="q35" value="D"> D. anxious to get back down</label>
+                            </div>
+                        </div>
+                        <div>
+                            <p class="font-semibold mb-2">36. What is implied about the descent?</p>
+                            <div class="space-y-1">
+                                <label class="block"><input type="radio" name="q36" value="A"> A. It was faster than going up.</label>
+                                <label class="block"><input type="radio" name="q36" value="B"> B. It required careful attention.</label>
+                                <label class="block"><input type="radio" name="q36" value="C"> C. It was more tiring than the ascent.</label>
+                                <label class="block"><input type="radio" name="q36" value="D"> D. The guide had to help the writer.</label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- PART 6 -->
+            <section id="part-6" class="part-container bg-white p-8 rounded-xl shadow-sm">
+                <h2 class="text-xl font-bold mb-4">Part 6: Gapped Text</h2>
+                <div class="bg-slate-50 p-4 rounded-lg mb-6 leading-relaxed">
+                    <h3 class="font-bold text-center mb-2 uppercase">The Mystery of Sleep</h3>
+                    <p class="mb-4">Why do we sleep? For a long time, scientists have debated this question. While it might seem obvious that sleep provides rest, the biological reasons are far more complex. <strong>(37) <select name="q37" class="border p-1 rounded"><option value="">-</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option><option value="F">F</option><option value="G">G</option></select></strong></p>
+                    <p class="mb-4">One theory suggests that sleep is essential for brain plasticity. This means the brain uses sleep to reorganize and process information gathered during the day. <strong>(38) <select name="q38" class="border p-1 rounded"><option value="">-</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option><option value="F">F</option><option value="G">G</option></select></strong></p>
+                    <p class="mb-4">Another major theory focuses on bodily restoration. During deep sleep stages, the body repairs tissues and synthesizes proteins. <strong>(39) <select name="q39" class="border p-1 rounded"><option value="">-</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option><option value="F">F</option><option value="G">G</option></select></strong></p>
+                    <p class="mb-4">Despite these discoveries, a significant percentage of the population suffers from chronic sleep deprivation. In our modern, fast-paced society, sleep is often the first thing sacrificed when schedules get busy. <strong>(40) <select name="q40" class="border p-1 rounded"><option value="">-</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option><option value="F">F</option><option value="G">G</option></select></strong></p>
+                    <p class="mb-4">Lack of sleep doesn't just make you feel groggy; it has serious health implications. Long-term deprivation has been linked to severe physical illnesses. <strong>(41) <select name="q41" class="border p-1 rounded"><option value="">-</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option><option value="F">F</option><option value="G">G</option></select></strong> This highlights the critical importance of a good night's rest.</p>
+                    <p class="mb-4"><strong>(42) <select name="q42" class="border p-1 rounded"><option value="">-</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option><option value="F">F</option><option value="G">G</option></select></strong> It seems that prioritizing sleep is not a luxury, but a biological necessity for our overall well-being.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
+                    <div class="border p-3 rounded"><strong>A.</strong> To conclude, modern science continues to uncover the vital role that sleep plays in maintaining human health.</div>
+                    <div class="border p-3 rounded"><strong>B.</strong> Animals, on the other hand, have entirely different sleeping patterns depending on their environment.</div>
+                    <div class="border p-3 rounded"><strong>C.</strong> Furthermore, it significantly impairs cognitive function, making concentration and decision-making difficult.</div>
+                    <div class="border p-3 rounded"><strong>D.</strong> People frequently trade sleep hours for work or entertainment, assuming they can simply catch up later.</div>
+                    <div class="border p-3 rounded"><strong>E.</strong> This restorative process is crucial for physical recovery, particularly after intense exercise or illness.</div>
+                    <div class="border p-3 rounded"><strong>F.</strong> Without this crucial downtime, our ability to learn and consolidate memories would be severely compromised.</div>
+                    <div class="border p-3 rounded"><strong>G.</strong> Today, thanks to advances in neuroscience, researchers are finally beginning to unravel the mystery.</div>
+                </div>
+            </section>
+
+            <!-- PART 7 (UPDATED FOR TEST 4) -->
+            <section id="part-7" class="part-container bg-white p-8 rounded-xl shadow-sm">
+                <h2 class="text-xl font-bold mb-4">Part 7: Multiple Matching</h2>
+                <p class="mb-6 text-slate-600">For questions 43-52, choose from the people (A-D). The people may be chosen more than once.</p>
+                
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-8">
+                    <div class="bg-slate-50 p-4 rounded-lg border border-slate-200">
+                        <h4 class="font-bold mb-2 text-blue-800">A. Alice</h4>
+                        <p class="text-sm leading-relaxed italic">"I took my test as soon as I turned 17. My parents paid for the lessons as a birthday present. I was extremely nervous on the day, and my legs were shaking so much I thought I wouldn't be able to press the pedals! Surprisingly, the examiner was very friendly and chatted to me, which helped me relax. I passed first time, much to my relief. Now I share a car with my brother."</p>
+                    </div>
+                    <div class="bg-slate-50 p-4 rounded-lg border border-slate-200">
+                        <h4 class="font-bold mb-2 text-blue-800">B. Ben</h4>
+                        <p class="text-sm leading-relaxed italic">"My experience wasn't great. I failed my first two tests because I hadn't prepared enough for the theory part. I thought it would be common sense! For the practical, my instructor was amazing. She made me practice the trickiest maneuvers until I could do them perfectly. Even though it took me a while, getting my licence was the best feeling. I use my car every day to commute to college."</p>
+                    </div>
+                    <div class="bg-slate-50 p-4 rounded-lg border border-slate-200">
+                        <h4 class="font-bold mb-2 text-blue-800">C. Carl</h4>
+                        <p class="text-sm leading-relaxed italic">"The reality of taking my test was completely different from what I'd expected. I didn't pass the test until my fourth attempt, but that was because of the practical test. I kept on making silly mistakes, you see. In fact, the other part of the test wasn't nearly as hard; all you had to do was learn the regulations about driving. I was getting pretty upset after failing three times, so my aunt, who owns a farm, let me go into a field and drive around, just to get used to the feeling. I think that helped a lot. I've been saving up like mad, and in a couple of weeks I'm confident I'll have enough to buy a decent second-hand car."</p>
+                    </div>
+                    <div class="bg-slate-50 p-4 rounded-lg border border-slate-200">
+                        <h4 class="font-bold mb-2 text-blue-800">D. Eddy Fredricks</h4>
+                        <p class="text-sm leading-relaxed italic">"I didn't really think about taking my driving test right up until I was 18. I had the idea that driving was basically dangerous, and I think that came from my grandmother. She had never got used to driving in busy traffic, and she used to tell me how awful it was, which put me off a lot. But when a couple of my friends passed their tests, I suddenly realised I really wanted to get my driving licence. Being optimistic, I just booked ten lessons at first, but in the end I needed over three times that many! Having a driving licence is going to be very useful. When the school term finishes in August, I've got a part-time job delivering books for a big bookshop, and I have to use their delivery van, so I couldn't do it if I hadn't passed my test."</p>
+                    </div>
+                </div>
+
+                <div class="space-y-4">
+                    <div class="flex flex-col md:flex-row md:items-center justify-between bg-slate-50 p-3 rounded-lg gap-2">
+                        <span class="text-slate-700">43. Who only realized they wanted to drive after seeing others do it?</span>
+                        <select name="q43" class="border border-slate-300 p-2 rounded w-full md:w-24 text-center font-bold text-blue-600"><option value="">-</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option></select>
+                    </div>
+                    <div class="flex flex-col md:flex-row md:items-center justify-between bg-slate-50 p-3 rounded-lg gap-2">
+                        <span class="text-slate-700">44. Who mentions the theory part of the test being easier than expected?</span>
+                        <select name="q44" class="border border-slate-300 p-2 rounded w-full md:w-24 text-center font-bold text-blue-600"><option value="">-</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option></select>
+                    </div>
+                    <div class="flex flex-col md:flex-row md:items-center justify-between bg-slate-50 p-3 rounded-lg gap-2">
+                        <span class="text-slate-700">45. Who received financial help for their lessons?</span>
+                        <select name="q45" class="border border-slate-300 p-2 rounded w-full md:w-24 text-center font-bold text-blue-600"><option value="">-</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option></select>
+                    </div>
+                    <div class="flex flex-col md:flex-row md:items-center justify-between bg-slate-50 p-3 rounded-lg gap-2">
+                        <span class="text-slate-700">46. Who intends to purchase their own vehicle soon?</span>
+                        <select name="q46" class="border border-slate-300 p-2 rounded w-full md:w-24 text-center font-bold text-blue-600"><option value="">-</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option></select>
+                    </div>
+                    <div class="flex flex-col md:flex-row md:items-center justify-between bg-slate-50 p-3 rounded-lg gap-2">
+                        <span class="text-slate-700">47. Who underestimated the number of lessons required?</span>
+                        <select name="q47" class="border border-slate-300 p-2 rounded w-full md:w-24 text-center font-bold text-blue-600"><option value="">-</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option></select>
+                    </div>
+                    <div class="flex flex-col md:flex-row md:items-center justify-between bg-slate-50 p-3 rounded-lg gap-2">
+                        <span class="text-slate-700">48. Who attributes their success to practicing on private property?</span>
+                        <select name="q48" class="border border-slate-300 p-2 rounded w-full md:w-24 text-center font-bold text-blue-600"><option value="">-</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option></select>
+                    </div>
+                    <div class="flex flex-col md:flex-row md:items-center justify-between bg-slate-50 p-3 rounded-lg gap-2">
+                        <span class="text-slate-700">49. Who needs their licence for upcoming employment?</span>
+                        <select name="q49" class="border border-slate-300 p-2 rounded w-full md:w-24 text-center font-bold text-blue-600"><option value="">-</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option></select>
+                    </div>
+                    <div class="flex flex-col md:flex-row md:items-center justify-between bg-slate-50 p-3 rounded-lg gap-2">
+                        <span class="text-slate-700">50. Who was negatively influenced by a relative's attitude towards driving?</span>
+                        <select name="q50" class="border border-slate-300 p-2 rounded w-full md:w-24 text-center font-bold text-blue-600"><option value="">-</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option></select>
+                    </div>
+                    <div class="flex flex-col md:flex-row md:items-center justify-between bg-slate-50 p-3 rounded-lg gap-2">
+                        <span class="text-slate-700">51. Who failed initially due to lack of preparation for the theory test?</span>
+                        <select name="q51" class="border border-slate-300 p-2 rounded w-full md:w-24 text-center font-bold text-blue-600"><option value="">-</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option></select>
+                    </div>
+                    <div class="flex flex-col md:flex-row md:items-center justify-between bg-slate-50 p-3 rounded-lg gap-2">
+                        <span class="text-slate-700">52. Who felt physical symptoms of anxiety before their test?</span>
+                        <select name="q52" class="border border-slate-300 p-2 rounded w-full md:w-24 text-center font-bold text-blue-600"><option value="">-</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option></select>
+                    </div>
+                </div>
+            </section>
+        </form>
+
+        <footer class="mt-12 text-center text-slate-400 text-sm">
+            Based on Cambridge English: First Practice Tests
+        </footer>
+    </div>
+
+    <!-- Results Modal -->
+    <div id="resultModal" class="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center hidden z-50">
+        <div class="bg-white p-8 rounded-2xl shadow-xl max-w-lg w-full text-center">
+            <h2 class="text-2xl font-bold mb-4">Test Submitted!</h2>
+            <p class="mb-6">Processing your scores and generating your PDF report...</p>
+            <div class="animate-spin rounded-full h-12 w-12 border-b-2 border-blue-600 mx-auto"></div>
+        </div>
+    </div>
+
+    <!-- Sign In Modal -->
+    <div id="signInModal" class="fixed inset-0 bg-slate-900 bg-opacity-80 flex items-center justify-center z-50">
+        <div class="bg-white p-8 rounded-2xl shadow-xl max-w-md w-full">
+            <h2 class="text-2xl font-bold mb-6 text-center text-slate-800">Sign In to Start</h2>
+            <div class="space-y-4">
+                <div>
+                    <label class="block text-sm font-semibold text-slate-600 mb-1">Full Name</label>
+                    <input type="text" id="candidateName" class="w-full border border-slate-300 p-3 rounded-lg focus:outline-none focus:border-blue-500" placeholder="Enter your full name" required>
+                </div>
+                <div>
+                    <label class="block text-sm font-semibold text-slate-600 mb-1">Test Date</label>
+                    <input type="date" id="testDate" class="w-full border border-slate-300 p-3 rounded-lg focus:outline-none focus:border-blue-500" required>
+                </div>
+                <button type="button" onclick="startTest()" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 rounded-lg transition mt-4">
+                    Start Test
+                </button>
+                <p id="signInError" class="text-red-500 text-sm hidden mt-2 text-center">Please fill in both fields.</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Updated Answers logic for Test 4 Content
+        const answers = {
+            q1: "D", q2: "A", q3: "A", q4: "A", q5: "A", q6: "B", q7: "C", q8: "A",
+            q9: "IT", q10: "OF", q11: "WITH", q12: "ALTHOUGH", q13: "BECAUSE", q14: "WHICH", q15: "BY", q16: "INTO",
+            q17: "REALITY", q18: "DEDICATION", q19: "TALENTED", q20: "SUCCESSFUL", q21: "CONFIDENCE", q22: "UNPREDICTABLE", q23: "DISAPPOINTMENT", q24: "COMBINATION",
+            q25: "TIME I SAW", q26: "SUCH BAD WEATHER THAT", q27: "IF I HAD BOUGHT", q28: "WOULD RATHER NOT GO", q29: "GOING TO BE BUILT", q30: "TIME YOU STARTED",
+            q31: "A", q32: "B", q33: "C", q34: "D", q35: "A", q36: "B",
+            q37: "G", q38: "F", q39: "E", q40: "D", q41: "C", q42: "A",
+            q43: "D", q44: "C", q45: "A", q46: "C", q47: "D", q48: "C", q49: "D", q50: "D", q51: "B", q52: "A"
+        };
+
+        // Navigation logic
+        function showPart(partNum) {
+            document.querySelectorAll('.part-container').forEach(p => p.classList.remove('active'));
+            document.getElementById(`part-${partNum}`).classList.add('active');
+            
+            document.querySelectorAll('.nav-btn').forEach(b => {
+                b.classList.remove('bg-blue-600', 'text-white');
+                b.classList.add('bg-white', 'text-slate-600', 'border');
+            });
+            document.getElementById(`btn-part-${partNum}`).classList.add('bg-blue-600', 'text-white');
+            document.getElementById(`btn-part-${partNum}`).classList.remove('bg-white', 'text-slate-600', 'border');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Timer Logic
+        let timeLeft = 75 * 60;
+        let timerInterval;
+        let candidateName = "";
+        let testDate = "";
+        const timerElement = document.getElementById('timer');
+
+        function startTest() {
+            const nameInput = document.getElementById('candidateName').value.trim();
+            const dateInput = document.getElementById('testDate').value;
+            
+            if (!nameInput || !dateInput) {
+                document.getElementById('signInError').classList.remove('hidden');
+                return;
+            }
+            
+            candidateName = nameInput;
+            testDate = dateInput;
+            document.getElementById('signInModal').classList.add('hidden');
+            
+            timerInterval = setInterval(() => {
+                timeLeft--;
+                const mins = Math.floor(timeLeft / 60);
+                const secs = timeLeft % 60;
+                timerElement.textContent = `${mins.toString().padStart(2, '0')}:${secs.toString().padStart(2, '0')}`;
+                if (timeLeft <= 0) {
+                    clearInterval(timerInterval);
+                    submitTest();
+                }
+                if (timeLeft < 300) timerElement.classList.replace('text-blue-600', 'text-red-600');
+            }, 1000);
+        }
+
+        function calculateScores() {
+            const formData = new FormData(document.getElementById('testForm'));
+            let uoeRaw = 0; 
+            let readingRaw = 0;
+
+            for(let i=1; i<=8; i++) if(formData.get(`q${i}`) === answers[`q${i}`]) uoeRaw++;
+            for(let i=9; i<=16; i++) if(formData.get(`q${i}`)?.toUpperCase().trim() === answers[`q${i}`]) uoeRaw++;
+            for(let i=17; i<=24; i++) if(formData.get(`q${i}`)?.toUpperCase().trim() === answers[`q${i}`]) uoeRaw++;
+            for(let i=25; i<=30; i++) if(formData.get(`q${i}`)?.toUpperCase().trim() === answers[`q${i}`]) uoeRaw += 2;
+
+            for(let i=31; i<=36; i++) if(formData.get(`q${i}`) === answers[`q${i}`]) readingRaw += 2;
+            for(let i=37; i<=42; i++) if(formData.get(`q${i}`) === answers[`q${i}`]) readingRaw += 2;
+            for(let i=43; i<=52; i++) if(formData.get(`q${i}`) === answers[`q${i}`]) readingRaw++;
+
+            return { uoeRaw, readingRaw };
+        }
+
+        function convertToScale(raw, type) {
+            if (type === 'reading') {
+                if (raw >= 37) return 180 + Math.round((raw-37)*4); 
+                if (raw >= 24) return 160 + Math.round((raw-24)*(20/13));
+                if (raw >= 16) return 140 + Math.round((raw-16)*(20/8));
+                return 122 + Math.round(raw);
+            } else { 
+                if (raw >= 24) return 180 + Math.round((raw-24)*4);
+                if (raw >= 18) return 160 + Math.round((raw-18)*(20/6));
+                if (raw >= 11) return 140 + Math.round((raw-11)*(20/7));
+                return 122 + Math.round(raw);
+            }
+        }
+
+        async function submitTest() {
+            clearInterval(timerInterval);
+            document.getElementById('resultModal').classList.remove('hidden');
+            
+            const scores = calculateScores();
+            const uoeScale = convertToScale(scores.uoeRaw, 'uoe');
+            const readingScale = convertToScale(scores.readingRaw, 'reading');
+            const averageScale = Math.round((uoeScale + readingScale) / 2);
+            
+            let level = averageScale >= 180 ? "C1" : (averageScale >= 160 ? "B2" : "B1");
+
+            setTimeout(() => {
+                generatePDF(scores, uoeScale, readingScale, averageScale, level);
+                document.getElementById('resultModal').classList.add('hidden');
+            }, 1500);
+        }
+
+        function generatePDF(scores, uoeScale, readingScale, averageScale, level) {
+            const { jsPDF } = window.jspdf;
+            const doc = new jsPDF();
+            const formData = new FormData(document.getElementById('testForm'));
+            
+            // --- PAGE 1: OVERVIEW & GRAPH ---
+            // Header
+            doc.setFillColor(30, 64, 175); // Deep Blue
+            doc.rect(0, 0, 210, 45, 'F');
+            doc.setTextColor(255, 255, 255);
+            doc.setFontSize(24);
+            doc.setFont(undefined, 'bold');
+            doc.text("Cambridge B2 First: Results Report", 20, 20);
+            doc.setFontSize(12);
+            doc.setFont(undefined, 'normal');
+            doc.text(`NAME: ${candidateName.toUpperCase().substring(0, 30)}`, 20, 30);
+            doc.text(`DATE: ${testDate}`, 20, 38);
+
+            // Summary Box
+            doc.setDrawColor(226, 232, 240);
+            doc.setFillColor(248, 250, 252);
+            doc.roundedRect(20, 55, 80, 40, 3, 3, 'FD');
+            
+            doc.setTextColor(71, 85, 105);
+            doc.setFontSize(12);
+            doc.text("Overall Score", 30, 68);
+            
+            doc.setFontSize(32);
+            doc.setTextColor(30, 64, 175);
+            doc.setFont(undefined, 'bold');
+            doc.text(averageScale.toString(), 30, 84);
+            
+            // Level Box
+            doc.roundedRect(110, 55, 80, 40, 3, 3, 'FD');
+            doc.setTextColor(71, 85, 105);
+            doc.setFontSize(12);
+            doc.setFont(undefined, 'normal');
+            doc.text("CEFR Level", 120, 68);
+            
+            if (level === 'C1') doc.setTextColor(147, 51, 234); // Purple
+            else if (level === 'B2') doc.setTextColor(22, 163, 74); // Green
+            else doc.setTextColor(220, 38, 38); // Red
+            
+            doc.setFontSize(32);
+            doc.setFont(undefined, 'bold');
+            doc.text(level, 120, 84);
+
+            // Graphical Representation
+            doc.setTextColor(30, 64, 175);
+            doc.setFontSize(16);
+            doc.text("Performance Graph", 20, 115);
+
+            // Chart Background
+            doc.setFillColor(241, 245, 249);
+            doc.roundedRect(20, 125, 170, 50, 3, 3, 'F');
+
+            // Grid and Axis
+            doc.setDrawColor(203, 213, 225);
+            doc.setFontSize(9);
+            doc.setFont(undefined, 'normal');
+            doc.setTextColor(100, 116, 139);
+            
+            const startX = 65;
+            const maxWidth = 110;
+            const maxScore = 200;
+            
+            // Draw grid lines
+            [0, 140, 160, 180, 200].forEach(mark => {
+                let x = startX + (mark / maxScore) * maxWidth;
+                doc.line(x, 130, x, 165);
+                doc.text(mark.toString(), x - 4, 172);
+            });
+
+            // Reading Bar
+            doc.text("READING", 25, 142);
+            doc.setFillColor(249, 115, 22); // Orange
+            let readWidth = (readingScale / maxScore) * maxWidth;
+            doc.rect(startX, 136, readWidth, 8, 'F');
+            doc.setFont(undefined, 'bold');
+            doc.setTextColor(255, 255, 255);
+            if (readWidth > 10) doc.text(readingScale.toString(), startX + readWidth - 8, 142);
+
+            // UOE Bar
+            doc.setFont(undefined, 'normal');
+            doc.setTextColor(100, 116, 139);
+            doc.text("USE OF ENG", 25, 157);
+            doc.setFillColor(16, 185, 129); // Emerald
+            let uoeWidth = (uoeScale / maxScore) * maxWidth;
+            doc.rect(startX, 151, uoeWidth, 8, 'F');
+            doc.setFont(undefined, 'bold');
+            doc.setTextColor(255, 255, 255);
+            if (uoeWidth > 10) doc.text(uoeScale.toString(), startX + uoeWidth - 8, 157);
+
+            // Performance Table
+            doc.autoTable({
+                startY: 190,
+                head: [['Component', 'Raw Score', 'Scale Score', 'CEFR Level']],
+                body: [
+                    ['Reading', `${scores.readingRaw}/42`, readingScale, readingScale >= 180 ? 'C1' : (readingScale >= 160 ? 'B2' : 'B1')],
+                    ['Use of English', `${scores.uoeRaw}/28`, uoeScale, uoeScale >= 180 ? 'C1' : (uoeScale >= 160 ? 'B2' : 'B1')]
+                ],
+                theme: 'striped',
+                headStyles: { fillColor: [30, 64, 175], textColor: 255, fontStyle: 'bold' },
+                alternateRowStyles: { fillColor: [241, 245, 249] }
+            });
+
+            // --- PAGE 2: RECOMMENDATIONS ---
+            doc.addPage();
+            doc.setFillColor(30, 64, 175);
+            doc.rect(0, 0, 210, 25, 'F');
+            doc.setTextColor(255, 255, 255);
+            doc.setFontSize(16);
+            doc.setFont(undefined, 'bold');
+            doc.text("Action Plan: 12 Steps to Improve Your Score", 20, 16);
+
+            doc.setTextColor(30, 30, 30);
+            doc.setFontSize(11);
+            doc.setFont(undefined, 'normal');
+            
+            const recommendations = [
+                "1. Read widely across different genres (news articles, reports, fiction) to build stamina and speed.",
+                "2. Practice skimming texts for general meaning before committing to reading them in detail.",
+                "3. Scan texts for specific information (names, dates, keywords) under strictly timed conditions.",
+                "4. Keep a dedicated vocabulary notebook, recording collocations and phrasal verbs in context.",
+                "5. Study word formation families (e.g., learn the noun, verb, adjective, and adverb forms of roots).",
+                "6. Focus on understanding the writer's attitude, tone, and implied meaning in complex articles.",
+                "7. Review advanced grammar structures such as mixed conditionals, passives, and relative clauses.",
+                "8. Master 'Key Word Transformations' by practicing how to rewrite sentences without changing meaning.",
+                "9. Pay special attention to dependent prepositions (e.g., 'interested in', 'responsible for').",
+                "10. Complete regular full-length practice tests to improve your time management during the actual exam.",
+                "11. Read texts aloud occasionally to improve your natural sense of rhythm and collocation in English.",
+                "12. Critically analyze your mistakes in practice tests to identify recurring weaknesses and target them."
+            ];
+
+            let yPos = 40;
+            doc.setDrawColor(30, 64, 175);
+            
+            recommendations.forEach((rec, index) => {
+                doc.setFillColor(239, 246, 255);
+                doc.circle(23, yPos - 1.5, 4, 'F');
+                doc.setTextColor(30, 64, 175);
+                doc.setFontSize(9);
+                doc.setFont(undefined, 'bold');
+                doc.text((index + 1).toString(), index < 9 ? 22 : 21, yPos - 0.5); 
+                
+                doc.setTextColor(50, 50, 50);
+                doc.setFontSize(11);
+                doc.setFont(undefined, 'normal');
+                let splitText = doc.splitTextToSize(rec.substring(rec.indexOf(" ") + 1), 160);
+                doc.text(splitText, 32, yPos);
+                
+                yPos += (splitText.length * 6) + 6;
+            });
+
+            // --- PAGE 3: DETAILED REVIEW ---
+            doc.addPage();
+            doc.setFillColor(30, 64, 175);
+            doc.rect(0, 0, 210, 25, 'F');
+            doc.setTextColor(255, 255, 255);
+            doc.setFontSize(16);
+            doc.setFont(undefined, 'bold');
+            doc.text("Test Review - Detailed Responses", 20, 16);
+            
+            doc.setTextColor(50, 50, 50);
+            doc.setFontSize(12);
+            doc.text("Part 7: Multiple Matching Reference", 20, 35);
+            doc.setFontSize(9);
+            doc.setFont(undefined, 'normal');
+            doc.text("A: Alice | B: Ben | C: Carl | D: Eddy Fredricks", 20, 42);
+
+            // Review Tables for all parts
+            doc.autoTable({
+                startY: 50,
+                head: [['Question', 'Your Answer', 'Correct Answer', 'Status']],
+                body: Object.keys(answers).map(key => {
+                    const userVal = (formData.get(key) || '').toUpperCase().trim();
+                    const correctVal = answers[key];
+                    return [
+                        key.replace('q', ''),
+                        userVal || 'NONE',
+                        correctVal,
+                        userVal === correctVal ? 'CORRECT' : 'INCORRECT'
+                    ];
+                }),
+                theme: 'grid',
+                headStyles: { fillColor: [30, 64, 175], textColor: 255, fontStyle: 'bold' },
+                styles: { fontSize: 9, cellPadding: 3 },
+                didParseCell: function(data) {
+                    if (data.section === 'body' && data.column.index === 3) {
+                        if (data.cell.raw === 'CORRECT') {
+                            data.cell.styles.textColor = [22, 163, 74]; // Green
+                            data.cell.styles.fontStyle = 'bold';
+                        } else {
+                            data.cell.styles.textColor = [220, 38, 38]; // Red
+                            data.cell.styles.fontStyle = 'bold';
+                        }
+                    }
+                }
+            });
+
+            doc.save("FCE_Detailed_Report.pdf");
+        }
+    </script>
+</body>
+</html>
